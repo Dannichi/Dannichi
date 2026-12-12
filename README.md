@@ -12,12 +12,12 @@
 ## 🌱 What I'm up to
 
 - 🔭 **Currently building:**
-   - Cognitia (LMS Web System)
-   - Mini-projects built with Java
+   - Cognitia (LMS Web System) [postponed]
+   - Mini-projects built with C#
 
 - 📚 **Currently learning:**
    - Front-End and UI/UX Design
-   - Problem-solving exercises with Java
+   - Problem-solving exercises with C#
    - Object-Oriented Programming (C#)
    - Data Structures and Algorithms (C#)
    - Integral Calculus 
@@ -37,6 +37,7 @@
     <td align="center"><img src="https://skillicons.dev/icons?i=c" width="55" alt="C"><br><sub><b>C</b></sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=java" width="55" alt="Java"><br><sub><b>Java</b></sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=git" width="55" alt="Git"><br><sub><b>Git</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=c#" width="55" alt="C#"><br><sub><b>C#</b></sub></td>
   </tr>
 </table>
 
