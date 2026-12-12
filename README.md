@@ -18,9 +18,9 @@
 - 📚 **Currently learning:**
    - Front-End and UI/UX Design
    - Problem-solving exercises with Java
-   - Object-Oriented Programming (Java)
-   - Data Structures and Algorithms (Java)
-   - Differential Calculus 1
+   - Object-Oriented Programming (C#)
+   - Data Structures and Algorithms (C#)
+   - Integral Calculus 
    - Exploring the version control
 
 - 🎯 **Goals:**
